@@ -10,9 +10,13 @@ became the plain "I design phone apps" so grandma recognises the job
 instantly, "move buttons" became the more spoken "move the buttons
 around", and the punchline stays on the last word, "grandchildren".
 21 words, inside the 25-word cap.
+Revision 3 (independent QC, 2026-12-17): vague "move the buttons
+around until people stop" became the concrete everyday image "move
+the buttons to where thumbs expect them, so nobody taps" — same gag,
+job clearer in plain words, punchline still last. 24 words.
 """
 
-ENTRY = 'Grandma, I design phone apps: I move the buttons around until people stop tapping the wrong one and phoning their grandchildren.'
+ENTRY = 'Grandma, I design phone apps: I move the buttons to where thumbs expect them, so nobody taps the wrong one and phones their grandchildren.'
 GATE_MAX = 200
 
 
